@@ -178,10 +178,10 @@
     <rect x="558" y="44" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:630ms" data-date="2026-08-23" data-level="1"/>
     <rect x="572" y="44" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:648ms" data-date="2026-08-30" data-level="0"/>
     <rect x="586" y="44" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:666ms" data-date="2026-09-06" data-level="0"/>
-    <rect x="600" y="44" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:684ms" data-date="2026-09-13" data-level="2"/>
+    <rect x="600" y="44" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:684ms" data-date="2026-09-13" data-level="1"/>
     <rect x="614" y="44" width="10" height="10" rx="2" fill="#39d353" class="cell cell-glow-bright" style="animation-delay:702ms" data-date="2026-09-20" data-level="4"/>
     <rect x="628" y="44" width="10" height="10" rx="2" fill="#26a641" class="cell cell-glow-bright" style="animation-delay:720ms" data-date="2026-09-27" data-level="3"/>
-    <rect x="642" y="44" width="10" height="10" rx="2" fill="#26a641" class="cell cell-glow-bright" style="animation-delay:738ms" data-date="2026-10-04" data-level="3"/>
+    <rect x="642" y="44" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:738ms" data-date="2026-10-04" data-level="2"/>
     <rect x="656" y="44" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:756ms" data-date="2026-10-11" data-level="2"/>
     <rect x="670" y="44" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:774ms" data-date="2026-10-18" data-level="2"/>
     <rect x="684" y="44" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:792ms" data-date="2026-10-25" data-level="1"/>
@@ -393,7 +393,7 @@
     <rect x="600" y="100" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:700ms" data-date="2026-09-17" data-level="0"/>
     <rect x="614" y="100" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:718ms" data-date="2026-09-24" data-level="0"/>
     <rect x="628" y="100" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:736ms" data-date="2026-10-01" data-level="1"/>
-    <rect x="642" y="100" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:754ms" data-date="2026-10-08" data-level="2"/>
+    <rect x="642" y="100" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:754ms" data-date="2026-10-08" data-level="1"/>
     <rect x="656" y="100" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:772ms" data-date="2026-10-15" data-level="0"/>
     <rect x="670" y="100" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:790ms" data-date="2026-10-22" data-level="0"/>
     <rect x="684" y="100" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:808ms" data-date="2026-10-29" data-level="0"/>
@@ -445,7 +445,7 @@
     <rect x="586" y="114" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:686ms" data-date="2026-09-11" data-level="1"/>
     <rect x="600" y="114" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:704ms" data-date="2026-09-18" data-level="1"/>
     <rect x="614" y="114" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:722ms" data-date="2026-09-25" data-level="1"/>
-    <rect x="628" y="114" width="10" height="10" rx="2" fill="#26a641" class="cell cell-glow-bright" style="animation-delay:740ms" data-date="2026-10-02" data-level="3"/>
+    <rect x="628" y="114" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:740ms" data-date="2026-10-02" data-level="2"/>
     <rect x="642" y="114" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:758ms" data-date="2026-10-09" data-level="2"/>
     <rect x="656" y="114" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:776ms" data-date="2026-10-16" data-level="1"/>
     <rect x="670" y="114" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:794ms" data-date="2026-10-23" data-level="0"/>
@@ -457,7 +457,7 @@
     <rect x="754" y="114" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:902ms" data-date="2026-12-04" data-level="0"/>
     <rect x="768" y="114" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:920ms" data-date="2026-12-11" data-level="0"/>
     <rect x="782" y="114" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:938ms" data-date="2026-12-18" data-level="0"/>
-    <rect x="796" y="114" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:956ms" data-date="2026-12-25" data-level="0"/>
+    <rect x="796" y="114" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:956ms" data-date="2026-12-25" data-level="2"/>
     <rect x="68" y="128" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:24ms" data-date="2025-12-27" data-level="0"/>
     <rect x="82" y="128" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:42ms" data-date="2026-01-03" data-level="0"/>
     <rect x="96" y="128" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:60ms" data-date="2026-01-10" data-level="0"/>
@@ -492,7 +492,7 @@
     <rect x="502" y="128" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:582ms" data-date="2026-08-01" data-level="0"/>
     <rect x="516" y="128" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:600ms" data-date="2026-08-08" data-level="0"/>
     <rect x="530" y="128" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:618ms" data-date="2026-08-15" data-level="2"/>
-    <rect x="544" y="128" width="10" height="10" rx="2" fill="#006d32" class="cell cell-glow-dim" style="animation-delay:636ms" data-date="2026-08-22" data-level="2"/>
+    <rect x="544" y="128" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:636ms" data-date="2026-08-22" data-level="1"/>
     <rect x="558" y="128" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:654ms" data-date="2026-08-29" data-level="0"/>
     <rect x="572" y="128" width="10" height="10" rx="2" fill="#161b22" class="cell" style="animation-delay:672ms" data-date="2026-09-05" data-level="0"/>
     <rect x="586" y="128" width="10" height="10" rx="2" fill="#0e4429" class="cell cell-glow-dim" style="animation-delay:690ms" data-date="2026-09-12" data-level="1"/>
@@ -528,7 +528,7 @@
 
     <!-- Live indicator -->
     <circle class="live-dot" cx="274" cy="171" r="3.5" fill="#39d353"/>
-    <text x="283" y="175" class="ts-label">updated 2026-12-25 02:17 UTC</text>
+    <text x="283" y="175" class="ts-label">updated 2026-12-25 10:04 UTC</text>
 
     <!-- Less → More scale -->
     <text x="692" y="175" class="legend-text" text-anchor="end">Less</text>
